@@ -36,7 +36,7 @@ export default function Login() {
         <p>Hospital Management System — patients, doctors, appointments, prescriptions and payments in one place.</p>
       </div>
       <form className="card auth-card" onSubmit={submit}>
-        <h2>Log in</h2>
+       <h2>Log in to MediCare</h2>
         <Alert>{error}</Alert>
         <label>Email
           <input type="email" value={email} onChange={(e) => setEmail(e.target.value)} required autoComplete="email" />
